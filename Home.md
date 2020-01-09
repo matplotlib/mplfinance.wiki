@@ -2,6 +2,9 @@
 
 - README use absolute (versus relative) links in "Contents" section, so that the links will work on PyPI.
   - note: this will mean links on PyPI will send user back to analogous place in README on GitHub, due to the limitations described here: https://github.com/pypa/warehouse/issues/4064
+- README near bottom, link to examples **folder** (*not* to a specific example notebook).
+  - clean up examples folder (create `scratch` subfolder).
+
 - "to be deprecated" warning for mpl-finance APIs.<br>(Can these be coded to write out only once after import?)
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L114-L170
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L56-L111
