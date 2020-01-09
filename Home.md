@@ -2,7 +2,8 @@
 
 - README use absolute (versus relative) links in "Contents" section, so that the links will work on PyPI.
   - note: this will mean links on PyPI will send user back to analogous place in README on GitHub, due to the limitations described here: https://github.com/pypa/warehouse/issues/4064
-- README near bottom, link to examples **folder** (*not* to a specific example notebook).
+
+- README near bottom, link to examples **folder** (*not* to a specific example notebook).<br>**Better yet** remove this section and create an *Examples* near the top of the README.
   - clean up examples folder (create `scratch` subfolder).
 
 - "to be deprecated" warning for mpl-finance APIs.<br>(Can these be coded to write out only once after import?)
