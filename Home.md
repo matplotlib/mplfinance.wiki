@@ -9,4 +9,5 @@
   - Customizing the Appearance of Plots
   - Technical Studies
   - `noshow=True` and return fig and [axes].<br>or, alternatively, accept `axis=ax` on which to plot OHLC or candlestick data.
+  - fix and/or replace old matplotlib finance documentation:<br>https://matplotlib.org/api/finance_api.html
   
