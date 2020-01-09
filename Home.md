@@ -1,8 +1,10 @@
 # mplfinance TODO
 
-- README:  use absolute (instead of relative) links in "Contents" section, so that the links will work on PyPI.
+- README use absolute (versus relative) links in "Contents" section, so that the links will work on PyPI.
   - note: this will mean links on PyPI will send user back to analogous place in README on GitHub, due to the limitations described here: https://github.com/pypa/warehouse/issues/4064
-- "to be deprecated" warning for mpl-finance APIs.  (Can these be coded to write out only once after import?)
+- "to be deprecated" warning for mpl-finance APIs.<br>(Can these be coded to write out only once after import?)
+  - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L114-L170
+  - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L56-L111
 - Prioritize:
   - Customizing the Appearance of Plots
   - Technical Studies
