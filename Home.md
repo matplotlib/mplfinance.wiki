@@ -1,12 +1,6 @@
 # mplfinance TODO
 ---
-- README: use absolute (vs relative) links in "Contents" section, so links will work on PyPI.
-  - keep in mind this will mean links on PyPI will send user back to analogous place in README on GitHub, due to the limitations described here: https://github.com/pypa/warehouse/issues/4064
----
-- README: near bottom, link to examples **folder** (*not* to a specific example notebook).<br>**Better yet** remove this section and create an *Examples* section (with its own internal link) near the top of the README.
-  - clean up examples folder (create `scratch` subfolder).
----
-- Release Notes: fix typo in date 2019-13-20 -> 2019-12-20
+- Ability to Save plot to File (png, etc)
 ---
 - Add a "deprecation" warning for `mpl-finance` APIs. &nbsp; (Can these be coded to write out only once after import?)
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L114-L170
@@ -19,4 +13,13 @@
 - `noshow=True` and return fig and [axes].<br>or, alternatively, accept `axis=ax` on which to plot OHLC or candlestick data.
 - Fix and/or Replace old matplotlib finance documentation:<br>https://matplotlib.org/api/finance_api.html
 - Show trading signals on plot
-- Ability to Save plot to File (png, etc)
+- Display plotted values when mouse-over
+
+---
+
+## DONE
+- README: use absolute (vs relative) links in "Contents" section, so links will work on PyPI.
+  - keep in mind this will mean links on PyPI will send user back to analogous place in README on GitHub, due to the limitations described here: https://github.com/pypa/warehouse/issues/4064
+- README: near bottom, link to examples **folder** (*not* to a specific example notebook).<br>**Better yet** remove this section and create an *Examples* section (with its own internal link) near the top of the README.
+  - clean up examples folder (create `scratch` subfolder).
+- Release Notes: fix typo in date 2019-13-20 -> 2019-12-20
