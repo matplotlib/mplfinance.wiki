@@ -13,8 +13,10 @@
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L56-L111
 ---
 ## What Priority should each of these be ??
-- Customizing the Appearance of Plots
+- Customizing the Appearance of Plots (colors, date format, style, etc)
 - Technical Studies
+  - which ones?  integrate with tulipy?
 - `noshow=True` and return fig and [axes].<br>or, alternatively, accept `axis=ax` on which to plot OHLC or candlestick data.
-- fix and/or replace old matplotlib finance documentation:<br>https://matplotlib.org/api/finance_api.html
-  
+- Fix and/or Replace old matplotlib finance documentation:<br>https://matplotlib.org/api/finance_api.html
+- Show trading signals on plot
+- Ability to Save plot to File (png, etc)
