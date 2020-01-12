@@ -13,7 +13,8 @@
 - `noshow=True` and return fig and [axes].<br>or, alternatively, accept `axis=ax` on which to plot OHLC or candlestick data.
 - Fix and/or Replace old matplotlib finance documentation:<br>https://matplotlib.org/api/finance_api.html
 - Show trading signals on plot
-- Display plotted values when mouse-over
+- Mouse-over displays plotted values
+- (maybe) Automatically determine if `addplot` values require a secondary_y (twinx).
 
 ---
 
