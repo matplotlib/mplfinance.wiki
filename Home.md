@@ -1,13 +1,12 @@
 # mplfinance TODO
 ---
-- Ability to Save plot to File (png, etc)
+- Customizing the Appearance of Plots (colors, date format, style, etc)
 ---
 - Add a "deprecation" warning for `mpl-finance` APIs. &nbsp; (Can these be coded to write out only once after import?)
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L114-L170
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L56-L111
 ---
 ## What Priority should each of these be ??
-- Customizing the Appearance of Plots (colors, date format, style, etc)
 - Technical Studies
   - which ones?  integrate with tulipy?
 - `noshow=True` and return fig and [axes].<br>or, alternatively, accept `axis=ax` on which to plot OHLC or candlestick data.
@@ -15,6 +14,10 @@
 - Show trading signals on plot
 - Mouse-over displays plotted values
 - (maybe) Automatically determine if `addplot` values require a secondary_y (twinx).
+- try in _check_data, if exception, check for whitespace in column names and raise key-error exception with more specific error message (unexpected white space in column names for 'Open', 'High', 'Low', 'Close' and/or 'Volume').
+- Clean up axis labels
+- Title for plot (?)
+- Legend (?)
 
 ---
 
@@ -24,3 +27,4 @@
 - README: near bottom, link to examples **folder** (*not* to a specific example notebook).<br>**Better yet** remove this section and create an *Examples* section (with its own internal link) near the top of the README.
   - clean up examples folder (create `scratch` subfolder).
 - Release Notes: fix typo in date 2019-13-20 -> 2019-12-20
+- Ability to Save plot to File (png, etc)
