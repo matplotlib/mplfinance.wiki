@@ -14,7 +14,7 @@
 - Show trading signals on plot
 - Mouse-over displays plotted values
 - (maybe) Automatically determine if `addplot` values require a secondary_y (twinx).
-- try in _check_data, if exception, check for whitespace in column names and raise key-error exception with more specific error message (unexpected white space in column names for 'Open', 'High', 'Low', 'Close' and/or 'Volume').
+- try in `_check_and_prepare_data(data)` around accessing DataFrame keys: if exception, check for whitespace in column names and raise key-error exception with more specific error message (unexpected white space in column names for 'Open', 'High', 'Low', 'Close' and/or 'Volume').
 - Clean up axis labels
 - Title for plot (?)
 - Legend (?)
