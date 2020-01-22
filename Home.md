@@ -24,6 +24,7 @@
 - Clean up axis labels
 - Title for plot (?)
 - Legend (?)
+- Volume Profile: https://stackoverflow.com/questions/58517234/using-a-charting-library-to-overlay-volume-profile-on-a-candlestick-chart-in-pyt
 
 ---
 
