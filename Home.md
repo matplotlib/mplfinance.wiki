@@ -3,6 +3,7 @@
 - Customizing the Appearance of Plots (colors, date format, style, etc)
   - style (colors, etc)  (include no_xgaps?)
   - customize Title and Axis Labels
+  - ability to modify plot aspect ratio (not just scale size)
 - README.md : provide a link for `examples` folder, at the end of "Basic Usage" just before "Release Notes"
 ---
 - Add a "deprecation" warning for `mpl-finance` APIs. &nbsp; (Can these be coded to write out only once after import?)
