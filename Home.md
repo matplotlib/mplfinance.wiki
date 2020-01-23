@@ -1,6 +1,8 @@
 # mplfinance TODO
 ---
 - Customizing the Appearance of Plots (colors, date format, style, etc)
+  - style (colors, etc)  (include no_xgaps?)
+  - customize Title and Axis Labels
 - README.md : provide a link for `examples` folder, at the end of "Basic Usage" just before "Release Notes"
 ---
 - Add a "deprecation" warning for `mpl-finance` APIs. &nbsp; (Can these be coded to write out only once after import?)
@@ -23,7 +25,8 @@
 - (maybe) Automatically determine if `addplot` values require a secondary_y (twinx).
 - try in `_check_and_prepare_data(data)` around accessing DataFrame keys: if exception, check for whitespace in column names and raise key-error exception with more specific error message (unexpected white space in column names for 'Open', 'High', 'Low', 'Close' and/or 'Volume').
 - Clean up axis labels
-- Title for plot (?)
+- Title for Figure.
+- Axis Labels
 - Legend (?)
 - Volume Profile: https://stackoverflow.com/questions/58517234/using-a-charting-library-to-overlay-volume-profile-on-a-candlestick-chart-in-pyt
 
