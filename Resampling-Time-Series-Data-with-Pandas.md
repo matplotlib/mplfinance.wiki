@@ -1,9 +1,11 @@
-* The following is from [Resampling Time Series Data with Pandas](http://benalexkeen.com/resampling-time-series-data-with-pandas/)
-* See also [Pandas 0.18.0 What's New](https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api), and
-* [pandas.DataFrame.resample](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.resample.html), and
-* [Pandas OHLC aggregation](https://stackoverflow.com/a/36223274/1639359)
+### - See also [Pandas 0.18.0 What's New](https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api), and
+### - [pandas.DataFrame.resample](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.resample.html), and
+### - [Pandas OHLC aggregation](https://stackoverflow.com/a/36223274/1639359)
 
-## Resampling options
+***
+# Resampling options
+## The following is from [Resampling Time Series Data with Pandas](http://benalexkeen.com/resampling-time-series-data-with-pandas/)
+
 * pandas comes with many in-built options for resampling, and you can even define your own methods.
 * In terms of date ranges, the following is a table for common time period options when resampling a time series:
 
