@@ -1,4 +1,4 @@
-### - See also [Pandas 0.18.0 What's New](https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api), and
+### - See also [Pandas 0.18.0 What's New](https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api){:target="_blank"}, and
 ### - See also <a href="https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api" target="_blank" rel="noopener">  Pandas 0.18.0 What's New</a>, and
 ### - [pandas.DataFrame.resample](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.resample.html), and
 ### - [Pandas OHLC aggregation](https://stackoverflow.com/a/36223274/1639359)
