@@ -2,7 +2,7 @@
 ---
 - Customizing the Appearance of Plots (colors, date format, style, etc)
   - style (colors, etc)
-- `secondary_y=[True|False]` for both panels, and for each call to `addplot()`
+- `secondary_y=[True|False|auto]` (default is `auto`) for both panels, and for each call to `addplot()`
 - third panel subplot
 - `mpf.axplot()` to be able to create unlimited subplots
 
