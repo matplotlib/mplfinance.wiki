@@ -1,10 +1,21 @@
 # mplfinance TODO
 ---
 - Customizing the Appearance of Plots (colors, date format, style, etc)
-  - style (colors, etc)  (include no_xgaps?)
-  - customize Title and Axis Labels
-  - ability to modify plot aspect ratio (not just scale size)
+  - style (colors, etc)
+- `secondary_y=[True|False]` for both panels, and for each call to `addplot()`
+- third panel subplot
+- `mpf.axplot()` to be able to create unlimited subplots
+
+
+---
+### DONE.  Awaiting Release of version 0.12.1
 - README.md : provide a link for `examples` folder, at the end of "Basic Usage" just before "Release Notes"
+- `no_xgaps` deprecated in favor of `show_nontrading`
+- `block=False` for non-blocking call to `mpf.plot()`
+- Customizations:
+  - ability to modify plot aspect ratio (not just scale size)
+  - customize Title and Axis Labels
+
 ---
 - Add a "deprecation" warning for `mpl-finance` APIs. &nbsp; (Can these be coded to write out only once after import?)
   - https://github.com/matplotlib/matplotlib/blob/0ea20132e306c4607617b61dca7143ea34d30ad0/lib/matplotlib/cbook/deprecation.py#L114-L170
