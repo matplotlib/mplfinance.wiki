@@ -3,9 +3,14 @@
 - Customizing the Appearance of Plots (colors, date format, style, etc)
   - style (colors, etc)
 - `secondary_y=[True|False|auto]` (default is `auto`) for both panels, and for each call to `addplot()`
-- third panel subplot
-- `mpf.axplot()` to be able to create unlimited subplots
-
+- third panel subplot (not this time around)
+- External Axes mode to be able to create unlimited subplots.
+  - (Perhaps through different API name `mpf.axplot()`)
+  - `mpf.plot(data,ax=axes,...) REQUIRES
+    - if volume is not None, then volume must be an axes for volume.
+    - all `addplot()` calls must have also specified their own ax=Axes
+      - is secondary_y used just to position the y-ticks/labels, or ignored.
+      - certainly we don't `twinx()` ??
 
 ---
 ### DONE.  Awaiting Release of version 0.12.1
