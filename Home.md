@@ -1,17 +1,24 @@
 # mplfinance TODO
+- ax.set_yscale('log')  (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
+- legends 
+- major/minor x-ticks (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
+
 ---
-- Customizing the Appearance of Plots (colors, date format, style, etc)
-  - style (colors, etc)
-- `secondary_y=[True|False|auto]` (default is `auto`) for both panels, and for each call to `addplot()`
-- third panel subplot (not this time around)
-- External Axes mode to be able to create unlimited subplots: <br>(Perhaps through different API name `mpf.axplot()`, perhaps just `mpf.plot(data,ax=axes,...)` <br> **External Axes mode REQUIRES:**
+
+- Research into External Axes mode to be able to create unlimited subplots: <br>(Perhaps through different API name `mpf.axplot()`, perhaps just `mpf.plot(data,ax=axes,...)` <br> **External Axes mode REQUIRES:**
   - If volume is not None, then volume must be an axes for volume.
   - All `addplot()` calls must have also specified their own ax=Axes
     - is secondary_y used just to position the y-ticks/labels, or ignored.
     - certainly we don't `twinx()` ??
+  - Initial experiments indicate that style is not applied if axis is created first, therefore maybe we provide `mpf.subplot()` to create subplots with the style already applied, and then continue as noted above passing in the axes that were created.
+- ax.set_title('title') via `mpf.addplot(title=...)` if/when subplots become available
+- third panel subplot (not this time around)
 
 ---
 ### DONE.  Awaiting Release of version 0.12.1
+- Customizing the Appearance of Plots (colors, date format, style, etc)
+  - style (colors, etc)
+- `secondary_y=[True|False|auto]` (default is `auto`) for both panels, and for each call to `addplot()`
 - README.md : provide a link for `examples` folder, at the end of "Basic Usage" just before "Release Notes"
 - `no_xgaps` deprecated in favor of `show_nontrading`
 - `block=False` for non-blocking call to `mpf.plot()`
