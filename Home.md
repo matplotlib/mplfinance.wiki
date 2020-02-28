@@ -1,4 +1,8 @@
 # mplfinance TODO
+- minor wording changes to `addplot.ipynb`
+  - "Notice also that we pass **an** alternative ..." (just above cell [16])
+  - "This is done by passing information [get rid of word `necessary`] (just below cell [2])
+  - cell [17] indicate "# this calculation has no financial meaning whatsoever; just generating some data to modify the order of magnitude and range to be able to demonstrate `secondary_y` on the main panel"
 - ax.set_yscale('log')  (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
 - legends 
 - major/minor x-ticks (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
