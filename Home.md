@@ -1,4 +1,5 @@
 # mplfinance TODO
+- In README.md **CHANGE** `readme_files/readme_29_1.png` **TO** `https://raw.githubusercontent.com/matplotlib/mplfinance/master/readme_files/readme_29_1.png` (and re-publish to Pypi)
 - minor wording changes to `addplot.ipynb`
   - "Notice also that we pass **an** alternative ..." (just above cell [16])
   - "This is done by passing information [get rid of word `necessary`] (just below cell [2])
