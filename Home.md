@@ -1,9 +1,4 @@
 # mplfinance TODO
-- In README.md **CHANGE** `readme_files/readme_29_1.png` **TO** `https://raw.githubusercontent.com/matplotlib/mplfinance/master/readme_files/readme_29_1.png` (and re-publish to Pypi)
-- minor wording changes to `addplot.ipynb`
-  - "Notice also that we pass **an** alternative ..." (just above cell [16])
-  - "This is done by passing information [get rid of word `necessary`] (just below cell [2])
-  - cell [17] indicate "# this calculation has no financial meaning whatsoever; just generating some data to modify the order of magnitude and range to be able to demonstrate `secondary_y` on the main panel"
 - ax.set_yscale('log')  (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
 - legends 
 - major/minor x-ticks (see [Issue #21](https://github.com/matplotlib/mplfinance/issues/21))
@@ -20,6 +15,13 @@
 - third panel subplot (not this time around)
 
 ---
+### DONE Awaiting release of 0.12.3a3
+- In README.md **CHANGE** `readme_files/readme_29_1.png` **TO** `https://raw.githubusercontent.com/matplotlib/mplfinance/master/readme_files/readme_29_1.png` (and re-publish to Pypi)
+- minor wording changes to `addplot.ipynb`
+  - "Notice also that we pass **an** alternative ..." (just above cell [16])
+  - "This is done by passing information [get rid of word `necessary`] (just below cell [2])
+  - cell [17] indicate "# this calculation has no financial meaning whatsoever; just generating some data to modify the order of magnitude and range to be able to demonstrate `secondary_y` on the main panel"
+
 ### DONE.  Awaiting Release of version 0.12.1
 - Customizing the Appearance of Plots (colors, date format, style, etc)
   - style (colors, etc)
