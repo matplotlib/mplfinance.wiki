@@ -1,5 +1,8 @@
 ## mplfinance wiki
 
-* https://github.com/matplotlib/mplfinance/wiki/Archive
+* [**SubPlots**]
 
-* https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas
+* [**Resampling-Time-Series-Data-with-Pandas**](https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas)
+
+* [Archive (mostly invalid)](https://github.com/matplotlib/mplfinance/wiki/Archive)
+
