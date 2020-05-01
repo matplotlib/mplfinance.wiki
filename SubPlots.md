@@ -18,10 +18,12 @@
     - MACD, Bollinger, Accumulation/Distribution Oscillator, Commodity Channel Index, Directional Movement Index, Etc.
 ---
 ### The Matplotlib Method
-* The `matplotlib` method requires that the user to call various matplotlib methods, external to `mplfinance`, in order to create a Figure and Axes (**SubPlots**) that the user then passes into `mpf.plot()`.
+* The `matplotlib` method requires the user to call various matplotlib methods, external to `mplfinance`, in order to create a Figure and Axes (**SubPlots**) that the user then passes into `mpf.plot()`.
   - **The user is responsible** to configure the size and location of the Axes objects within the Figure.
   - **The user is responsible** to display the Figure (as mplfinance will not `show()` the Figure).
 * It is expected that this Matplotlib Method will give the user enough full control over the Figure and Axes to do whatever they want to do that matplotlib can do.  This includes:
-  - plotting additional data, plotting multiple ohlc/candlestick plots on the same axes, placing multiple candlestick plots side-by-side, etc.
-  - It is expect that this will also should include the ability to do **event handling** and/or **monitoring** (live updating) on the plot.
+  - plotting additional data (such as study data from multiple studies, trading signals, etc.) on as many subplots as desired.
+  - plotting multiple ohlc/candlestick plots on the same axes.
+  - plotting multiple candlestick plots side-by-side, or in any other geometry desired.
+  - It is expected that this Matplotlib Method will also provide the ability to do **event handling** and/or **monitoring** (live updating), but presently I'm not 100% sure about this (due to my own limited experience with matplotlib event handling and monitoring).
 ---
