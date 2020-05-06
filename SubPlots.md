@@ -16,6 +16,12 @@
   - with volume, and 
   - with one, or two, common studies such as:
     - MACD, Bollinger, Accumulation/Distribution Oscillator, Commodity Channel Index, Directional Movement Index, Etc.
+
+* TODO:
+  - add hlines,vlines, etc. to make_addplot()
+  - make_addplot() support all types and kwargs that plot() does?? (_except_ kwarg `addplot=` itself)
+
+
 ---
 ### The Matplotlib Method
 * The `matplotlib` method requires the user to call various matplotlib methods, external to `mplfinance`, in order to create a Figure and Axes (**SubPlots**) that the user then passes into `mpf.plot()`.
