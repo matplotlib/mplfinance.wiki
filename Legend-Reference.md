@@ -1,0 +1,2 @@
+* https://matplotlib.org/3.2.1/gallery/text_labels_and_annotations/legend_demo.html#sphx-glr-gallery-text-labels-and-annotations-legend-demo-py
+* https://matplotlib.org/3.2.1/api/_as_gen/matplotlib.axes.Axes.legend.html#matplotlib.axes.Axes.legend
