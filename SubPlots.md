@@ -6,21 +6,16 @@
 ---
 ### The Simple Method
 * The Simple Method ***will be easy to use and will require little or no knowledge of matplotlib***, but will have some limitations (described below)
-* Despite these limitations, the Simple Method will handle 90% of the most common types of financial plots and market studies that people want to do.
+* Despite these limitations, the Simple Method will handle 95% of the most common types of financial plots and market studies that people want to do.
 * The simple method will have the following limitations on its capabilities:  
-   - There will be a maximum of 3 subplots.
+   - There will be a maximum of 10 subplots.
    - The subplots are always stacked vertically.
    - There will be only one x-axis that all three subplots share.
 * This simple method is adequate to plot: 
   - ohlc, candlesticks, etc.
   - with volume, and 
-  - with one, or two, common studies such as:
+  - with one or more studies/indicators, such as:
     - MACD, Bollinger, Accumulation/Distribution Oscillator, Commodity Channel Index, Directional Movement Index, Etc.
-
-* TODO:
-  - add hlines,vlines, etc. to make_addplot()
-  - make_addplot() support all types and kwargs that plot() does?? (_except_ kwarg `addplot=` itself)
-
 
 ---
 ### The Matplotlib Method
