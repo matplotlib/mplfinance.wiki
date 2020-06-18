@@ -17,12 +17,12 @@
 
     def drawChart(df):
         # Calculate Stochastic
-        df["slowk"], df["slowd"] = talib.STOCH(df["High"], df["Low"], df["Close"], fastk_period=5, slowk_period=3,
-                                               slowk_matype=0, slowd_period=3, slowd_matype=0)
+        df["slowk"], df["slowd"] = talib.STOCH(df["High"], df["Low"], df["Close"], fastk_period=5, 
+                                               slowk_period=3, slowk_matype=0, slowd_period=3, slowd_matype=0)
 
         # Calculate Bollinger Band
-        df["upperband"], df["middleband"], df["lowerband"] = talib.BBANDS(df["Close"], timeperiod=5, nbdevup=2, nbdevdn=2,
-                                                                          matype=0)
+        df["upperband"], df["middleband"], df["lowerband"] = talib.BBANDS(df["Close"], timeperiod=5, 
+                                                                          nbdevup=2, nbdevdn=2, matype=0)
         # Prune data to last 30 values
         df = df[-30:]
     
