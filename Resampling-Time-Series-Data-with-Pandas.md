@@ -3,7 +3,7 @@
 ## 1. Single time-series value to OHLC data:
 In this method, you take a single value (for example "Close") and use that to generate Open, High, Low, and Close for the resample period.  
 
-If you want Volume also, you then have to resample the volume separately.  Then, to be able to use the resampled data in `mpf.plot()` you need to combine the two resamples (ohlc and volume) into a single dataframe, and ensure the colume names are what mplfinance wants (or alternatively, use the `columns=` kwarg to specify your own custom column names).  This method uses the `ohcl()` aggregator function of the Pandas.DataFrame.Resample class. 
+If you want Volume also, you then have to resample the volume separately.  Then, to be able to use the resampled data in `mpf.plot()` you need to combine the two resamples (ohlc and volume) into a single dataframe, and ensure the column names are what mplfinance wants (or alternatively, use the `columns=` kwarg to specify your own custom column names).  This method uses the `ohcl()` aggregator function of the Pandas.DataFrame.Resample class. 
 #### [**There is an example of this type of resampling here.**](https://github.com/DanielGoldfarb/stackoverflow_60982755/blob/master/stackoverflow_60982755.ipynb)  
 
 ---
