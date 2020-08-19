@@ -16,12 +16,10 @@ In this case you must provide a mapping to the `agg()` function of the Resample 
 
 ---
 
-<br>
-
 ---
 ---
 ## SEE ALSO:
----
+
 ### - <a href="https://pandas.pydata.org/pandas-docs/version/0.18.0/whatsnew.html#resample-api" target="_blank" rel="noopener">  Pandas 0.18.0 What's New</a>, and
 ### - [pandas.DataFrame.resample](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.resample.html), and
 ### - [Pandas OHLC aggregation](https://stackoverflow.com/a/36223274/1639359)
