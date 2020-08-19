@@ -16,8 +16,6 @@ In this case you must provide a mapping to the `agg()` function of the Resample 
 
 ---
 ---
-<br><br><br><br>
----
 ---
 <br><br>
 ---
