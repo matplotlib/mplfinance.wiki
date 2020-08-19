@@ -15,9 +15,10 @@ In this case you must provide a mapping to the `agg()` function of the Resample 
 #### [There is an example of this type of resampling here](https://github.com/matplotlib/mplfinance/blob/master/examples/scratch_pad/pandas_resample_test.ipynb)
 
 ---
+
+<br>
+
 ---
----
-<br><br>
 ---
 ## SEE ALSO:
 ---
