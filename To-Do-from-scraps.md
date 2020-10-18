@@ -1,3 +1,4 @@
 - BUG: Skipped panel(s) raise an exception, ***but*** Panel 0 skipped does ***not*** raise an exception.
 - BUG?:  There may be an issue with plotting **volume** on "Main Panel"
 - Has old panel-code been removed?
+- Check that regression tests work on MacBook
