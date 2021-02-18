@@ -1,6 +1,8 @@
-There are **two** ways to gain access to mplfinance's Axes objects:
+## There are **two** ways to gain access to mplfinance's Figure and Axes objects:
 
-**1.** set `returnfig=True` when calling plot.  This is the preferred way:
+---
+
+### 1. set `returnfig=True` when calling `mpf.plot()`.  This is the preferred way:
 ```python
   fig, axlist = mpf.plot(data,...,returnfig=True,...)
 ```
@@ -14,7 +16,7 @@ For example, if you have 3 panels then `returnfig=True` will return 6 Axes objec
 
 ---
 
-**2.** Create your own Figure and Axes objects and pass these into mplfinance.  [**You can see examples of how to do this here.**](https://github.com/matplotlib/mplfinance/blob/master/examples/external_axes.ipynb)
+### 2. Create your own Figure and Axes objects and pass these into mplfinance.  [**You can see examples of how to do this here.**](https://github.com/matplotlib/mplfinance/blob/master/examples/external_axes.ipynb)
 
 This method is discouraged.  Although it gives you greater control over the Figure and Axes objects, there are some mplfinance features that may be unavailable simply because mplfinance no longer has control over the creation of the Figure and Axes objects.  This technique should only be used if you are quite familiar with Matplotlib, and if what you are trying to accomplish cannot be done in any other way (ask, maybe it can).
 
