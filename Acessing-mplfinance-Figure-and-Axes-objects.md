@@ -12,7 +12,7 @@ For example, if you have 3 panels then `returnfig=True` will return 6 Axes objec
 - `axlist[0]` and `axlist[1]` will be the primary and secondary axes, respectively, for panel **0**.
 - `axlist[2]` and `axlist[3]` will be the primary and secondary axes, respectively, for panel **1**, etc.
 
-**Note** that normally `mpf.plot()` will display the plot for you; however when `returnfig=True` then mplfinance assumes you want to do some of your own modifications to the Figure or Axes objects before displaying them, so it does not `show` the figure.  Therefore *when you are ready to show the figure, call* **`mpf.show()`**.
+**Note** that normally `mpf.plot()` will display the plot for you; however when `returnfig=True` then mplfinance assumes you want to do some of your own modifications to the Figure or Axes objects before displaying them, so it does not `show` the figure.  *Therefore, when you are ready to show the figure, call* **`mpf.show()`**.
 
 ---
 
