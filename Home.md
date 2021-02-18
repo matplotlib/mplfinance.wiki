@@ -3,7 +3,7 @@
 
 * [**Mplfinance Style Sheets Reference**](https://github.com/matplotlib/mplfinance/wiki/Mplfinance-Style-Sheets-Reference)
 
-* [**Acessing mplfinance Figure and Axes objects**]()
+* [**Acessing mplfinance Figure and Axes objects**](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects)
 
 * [**Resampling-Time-Series-Data-with-Pandas**](https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas)
 
