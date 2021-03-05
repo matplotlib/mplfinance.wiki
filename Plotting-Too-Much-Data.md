@@ -35,15 +35,20 @@
 * Consider plotting intraday candles at 1 minute intervals, for one full week of trading (5 trading days) at 6.5 hours each day: that's 1950 candles.  
 * A typical 27 inch (diagonal) computer monitor is 23.5 inches wide.  1950 candles full screen, and let's assume a space of 1/5 of a candle between each candle (so they aren't touching each other).  Each candle will be less than 0.26 millimeters.
 * The smallest object the average human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.
-* You **will** see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself).  The 1/5 candle-width space between each candle is actuall too small to see; the candles will appear touching, making it difficult to distingish one candle from the next.  The space would have to be more like 2/5 the width of a candle, leaving less of the 23.5 inches for candles, so each candle would then be only about 0.22 millimeters wide.
-* Bottom line: you are not going to be able to see details on that many candles, unless you use a much larger monitor, say 120 inch (diagonal) flat screen TV, the width of which is about 83 inches, making each candle about 0.9 millimeters.
+* You **will** see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself). 
+  * Also, the 1/5 candle-width space between each candle is actually too small to see; so the candles will appear to be touching.  
+  * In practice (on a 27 inch monitor) the space between candles should be more like 2/5 the width of a candle; this leaves less (of the 23.5 inches) for candles themselves, so each candle would then be only about 0.22 millimeters wide.
+* Bottom line: You are not going to be able to see details on that many candles, unless you use a much larger monitor.
+  * If we use a 120 inch (diagonal) flat screen TV, the width of which is about 83 inches, each candle will be about 0.9 millimeters wide.
 
 ### The limitations of computer monitors (and printers).
-* All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
-* A **Full High Definition (FHD)** monitor is **1920 x 1080 pixels**.  No matter how large the monitor is, there will be **less** than 1 pixel to display the width of a candle (and it's wick).  Such a monitor simply cannot draw 1950 candles.
-* **4K UHD** (Ultra High Definition) is **3840 x 2160** gives 1.64 pixels per candle (if 1/5 candle space between each).  Still cannot draw 1950 candles.
-* **8K UHD** is **7680 x 4320** gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
+* All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors here, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
+* A **Full High Definition (FHD)** monitor is **1920 x 1080 pixels**.  No matter how large the monitor is, there will be **less** than 1 pixel to display the width of a candle.  Such a monitor simply cannot draw 1950 candles (no matter how large the monitor).
+* **4K UHD** (Ultra High Definition) is **3840 x 2160 pixels**, giving 1.64 pixels per candle (if 1/5 candle space between each).  Still *not enough* to draw 1950 candles.
+* **8K UHD** at **7680 x 4320 pixels** gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
 
+### The above analysis 
+for both vision and monitor/printer resolution, did not consider the space needed for the plot's axes frame, for the y-axis ticks, and for the price labels.  Thus the above is a *generous* estimate; the actual candle sizes would there be even smaller.
 
 ---
 ## What Can We Do About Plotting So Much Data?
