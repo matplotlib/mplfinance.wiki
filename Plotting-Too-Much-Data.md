@@ -16,3 +16,22 @@
 
 ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/500CandlesHighResolution.png)
 ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/500CandlesHighResolution.png)
+
+---
+## What Can You Do to Plot So Much Data?
+* There are a number of things that can be done, including:
+  * interactive zoom
+  * use `type=line`
+  * resample data
+  * plot less data
+* The Images Below show 2000 rows of ohlc data, **first as `type='candle'` and then as `type='line'**.
+  * If you are taking this much of a "big picture view" of your data (in this case over 7 years worth) ask yourself if seeing the individual candle patterns will really make a difference to you.  If not, then perhaps use a line chart.  If yes, then consider resampling your data, so that each candle represents, not one day, but one week, or one month, etc.
+
+![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png)
+![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png)
+
+
+![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)
+![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)
+
+
