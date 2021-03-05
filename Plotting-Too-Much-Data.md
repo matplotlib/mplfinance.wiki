@@ -32,8 +32,8 @@ No.  The limitations on being able to see candle detail for many candles at once
 
 ### The limitations of computer monitors (and printers).
 * All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
-* A **Full High Definition (FHD)** monitor is **1920 x 1080 pixels**.  No matter how large the monitor is, the will be **less** than 1 pixel to display the width of a candle (and it's wick).  Such a monitor simply cannot draw 1950 candles.
-* **4K UHD** (Ultra High Definition) is **3840 x 2160** gives 1.64 pixels per candle (if 1/5 candle space between each).  Stil cannot draw a candle.
+* A **Full High Definition (FHD)** monitor is **1920 x 1080 pixels**.  No matter how large the monitor is, there will be **less** than 1 pixel to display the width of a candle (and it's wick).  Such a monitor simply cannot draw 1950 candles.
+* **4K UHD** (Ultra High Definition) is **3840 x 2160** gives 1.64 pixels per candle (if 1/5 candle space between each).  Still cannot draw 1950 candles.
 * **8K UHD** is **7680 x 4320** gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
 
 
