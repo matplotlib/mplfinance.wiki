@@ -54,9 +54,11 @@ for both vision and monitor/printer resolution, did not consider the space neede
 ## What Can We Do About Plotting So Much Data?
 * There are several things that can be done about plotting a large amount of data, and which one you choose depends partly on what your goals are.  Here are some of the choices:
   * use `type=line`
-  * plot less data
   * interactive zoom
+  * plot less data
   * resample data
+
+  **Below we explore each of these four approaches:**
 
 * If you really need to see the "big picture", for example a week or more of of intraday data, or more than 5 or 6 years of daily data, then consider making a **line** plot.  You are not going to be able to see detailed candlestick patterns anyway, and a line plot gives a smoother, cleaner view of the price movement and trends.
 
