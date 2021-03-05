@@ -18,9 +18,20 @@
 ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/500CandlesHighResolution.png)
 
 ---
-## Is there something wrong with Mplfinance?  Why does it work this way?
-- No, this has nothing to do with mplfinance.  
-  - This is largely due to the current state of computer graphics technology, and partially due to the limitations of human eyesight.
+## Is there something wrong with Mplfinance?
+- No.  The limitations on being able to see candle detail for many candles at once, are due primarily to two things:
+  - the limitations of human eyesight.
+  - the current state of computer graphics technology
+
+Consider plotting 1800 candles.  Think of it this way:  Let's say your monitor is 24 inches wide (and let's assume your monitor has more than enough pixels, say 20,000 pixels across, to clearly draw the candles).  That means each candle is going to be less than 0.0127 inches wide.  That's about 1/3 of millmeter.  While possible to see, if you look very closely, it will still be difficult for your eye to see each candle as anything more than a small line (being as your eye would need to distinguish 3 candles in the space of 1 millimeter!)
+
+Now consider your monitor.  **What is the resolution of your monitor?**  Mine is basic HD, or 1920x1080.  On my monitor, 1883 candles means each candle is going to be about 1 pixel wide (with *no* space between candles).  Thus it impossible for the monitor to draw a candle.
+
+Presently, the maximum resolution monitor available to consumers is 8K, which is 7680 x 4320 pixels: *this monitor will have only 4 pixels with which to draw the width of each candle*, or 3 pixels if you leave 1 pixel of space between each candle.  
+
+**Can you see clearly 4 pixels on your screen??** 
+
+If you can find me a software package and consumer available monitor (or printer) that can clearly display 1883 candles in a single plot, then I will be willing to consider this a bug and do what I can to improve the mplfinance package.
 
 
 ---
