@@ -1,5 +1,5 @@
 ## Contents:
-* [**What *is* Too Much Data?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#plotting-too-much-data)
+* [**What *is* Too Much Data?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#what-is-plotting-too-much-data)
 * [**How Much is Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#how-many-candles-are-too-many-to-see)
 * [**Why is there even such a thing as Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#is-there-something-wrong-with-mplfinance)
 * [**What Can Be Done About This?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#what-can-we-do-about-plotting-so-much-data)
