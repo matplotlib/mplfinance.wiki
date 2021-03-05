@@ -1,8 +1,8 @@
-# Contents:
-## Plotting Too Much Data
-## How Much is Too Much?
-## Why is there even such a thing as Too Much?
-## What Can Be Done About This
+## Contents:
+* Plotting Too Much Data
+* How Much is Too Much?
+* Why is there even such a thing as Too Much?
+* What Can Be Done About This
 
 
 ---
