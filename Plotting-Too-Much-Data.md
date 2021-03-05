@@ -32,22 +32,9 @@ No.  The limitations on being able to see candle detail for many candles at once
 
 ### The limitations of computer monitors (and printers).
 * All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
-* A Full High Definition (FHD) monitor is 1920 x 1080 pixels.  No matter how large the monitor is, the will be **less** than 1 pixel to display the width of a candle (and it's wick).  Such a monitor simply cannot draw 1950 candles.
-* 4K UHD (Ultra High Definition) is 3840 x 2160 gives 1.64 pixels per candle (if 1/5 candle space between each).  Stil cannot draw a candle.
-* 8K UHD is 7680 x 4320 gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
-
-
-
-
-While possible to see, if you look very closely, it will still be difficult for your eye to see each candle as anything more than a small line (being as your eye would need to distinguish 3 candles in the space of 1 millimeter!)
-
-Now consider your monitor.  **What is the resolution of your monitor?**  Mine is basic HD, or 1920x1080.  On my monitor, 1883 candles means each candle is going to be about 1 pixel wide (with *no* space between candles).  Thus it impossible for the monitor to draw a candle.
-
-Presently, the maximum resolution monitor available to consumers is 8K, which is 7680 x 4320 pixels: *this monitor will have only 4 pixels with which to draw the width of each candle*, or 3 pixels if you leave 1 pixel of space between each candle.  
-
-**Can you see clearly 4 pixels on your screen??** 
-
-If you can find me a software package and consumer available monitor (or printer) that can clearly display 1883 candles in a single plot, then I will be willing to consider this a bug and do what I can to improve the mplfinance package.
+* A **Full High Definition (FHD)** monitor is **1920 x 1080 pixels**.  No matter how large the monitor is, the will be **less** than 1 pixel to display the width of a candle (and it's wick).  Such a monitor simply cannot draw 1950 candles.
+* **4K UHD** (Ultra High Definition) is **3840 x 2160** gives 1.64 pixels per candle (if 1/5 candle space between each).  Stil cannot draw a candle.
+* **8K UHD** is **7680 x 4320** gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
 
 
 ---
