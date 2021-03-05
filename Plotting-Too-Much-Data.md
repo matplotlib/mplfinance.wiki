@@ -37,7 +37,7 @@
 * The smallest object the average human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.
 * You **will** see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself). 
   * Also, the 1/5 candle-width space between each candle is actually too small to see; so the candles will appear to be touching.  
-  * In practice (on a 27 inch monitor) the space between candles should be more like 2/5 the width of a candle; this leaves less (of the 23.5 inches) for candles themselves, so each candle would then be only about 0.22 millimeters wide.
+  * In practice, to be large enough to see on a 27 inch monitor, the space between 1950 candles should be more like 2/5 the width of a candle; this takes away some of the 23.5 inches from candles themselves, so each candle would then be only about 0.22 millimeters wide.
 * Bottom line: You are not going to be able to see details on that many candles, unless you use a much larger monitor.
   * If we use a 120 inch (diagonal) flat screen TV, the width of which is about 83 inches, each candle will be about 0.9 millimeters wide.
 
