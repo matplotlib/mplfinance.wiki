@@ -2,7 +2,7 @@
 * [**Plotting Too Much Data**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#plotting-too-much-data)
 * [**How Much is Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#how-many-candles-are-too-many-to-see)
 * [**Why is there even such a thing as Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#is-there-something-wrong-with-mplfinance)
-* What Can Be Done About This?
+* [**What Can Be Done About This?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#what-can-we-do-about-plotting-so-much-data)
 
 
 ---
@@ -46,7 +46,7 @@ No.  The limitations on being able to see candle detail for many candles at once
 
 ---
 ## What Can We Do About Plotting So Much Data?
-* There are a number of things that can be done, including:
+* There are several things that can be done about plotting a large amount of data, and which one you choose depends partly on what your goals are.  Here are some of the choices:
   * use `type=line`
   * plot less data
   * interactive zoom
