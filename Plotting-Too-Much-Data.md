@@ -1,12 +1,12 @@
 ## Contents:
-* [**Plotting Too Much Data**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#plotting-too-much-data)
+* [**What *is* Too Much Data?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#plotting-too-much-data)
 * [**How Much is Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#how-many-candles-are-too-many-to-see)
 * [**Why is there even such a thing as Too Much?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#is-there-something-wrong-with-mplfinance)
 * [**What Can Be Done About This?**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data#what-can-we-do-about-plotting-so-much-data)
 
 
 ---
-## Plotting Too Much Data
+## What is Plotting Too Much Data?
 
 * Sometimes, without realizing it, users plot so much data that it becomes impossible to see the detailed shapes of candles or ohlc-bars.  
 * In such a case, *it's easy to ***think*** that you have a **line** plot instead of **candles***, as shown below:
