@@ -35,11 +35,11 @@
 * Consider plotting intraday candles at 1 minute intervals, for one full week (5 trading days) at 6.5 hours each day: that's 1950 candles.  
 * A typical 27 inch (diagonal) computer monitor is 23.5 inches wide.  Plot 1950 candles full screen, and assume a space of 1/5 of a candle between each candle (so they aren't touching each other).  Each candle will be less than 0.26 millimeters.
 * The smallest object the average human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.
-* You **will** see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself). 
+* You **will** see a 0.26mm candle, but you would be hard pressed to make out many details (such as distinguishing the wick from the candle itself). 
   * Also, the 1/5 candle-width space between each candle is actually too small to see; so the candles will appear to be touching.  
   * In practice, to be large enough to see on a 27 inch monitor, the space between 1950 candles should be more like 2/5 the width of a candle; this takes away some of the 23.5 inches from candles themselves, so each candle would then be only about 0.22 millimeters wide.
 * Bottom line: You are not going to be able to see details on that many candles, unless you use a much larger monitor.
-  * If we use a 120 inch (diagonal) flat screen TV, the width of which is about 83 inches, each candle will be about 0.9 millimeters wide.
+  * If we use a 120 inch (diagonal) flat screen TV, with a width of 83 inches, then each candle will be about 0.9 millimeters wide.
 
 ### The limitations of computer monitors (and printers).
 * All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors here, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
