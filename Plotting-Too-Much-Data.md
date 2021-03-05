@@ -10,7 +10,7 @@
 * How many is "Too Many" depends on the **size** of your plot, and the **resolution of your monitor** (or printer).
 * The **Above** image shows **500 candles**.
 * **Below** is **the exact same 500 candle plot** made full screen on a 27 inch monitor with basic HD (1920 x 1080) resolution.  
-* **Notice** that ***now***, **at full screen**, you can somewhat make out the appearance of candles:
+* **Notice** that **now**, **at full screen**, you can somewhat make out the appearance of candles:
 
 ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/500CandlesHighResolution.png)
 ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/500CandlesHighResolution.png)
