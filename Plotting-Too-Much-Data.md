@@ -45,7 +45,7 @@ No.  The limitations on being able to see candle detail for many candles at once
 
 
 ---
-## What Can You Do About Plotting So Much Data?
+## What Can We Do About Plotting So Much Data?
 * There are a number of things that can be done, including:
   * use `type=line`
   * plot less data
