@@ -38,8 +38,8 @@
 * You **will** see a 0.26mm candle, but you would be hard pressed to make out many details (such as distinguishing the wick from the candle itself). 
   * Also, the 1/5 candle-width space between each candle is actually too small to see; so the candles will appear to be touching.  
   * In practice, to be large enough to see on a 27 inch monitor, the space between 1950 candles should be more like 2/5 the width of a candle; this takes away some of the 23.5 inches from candles themselves, so each candle would then be only about 0.22 millimeters wide.
-* Bottom line: You are not going to be able to see details on that many candles, unless you use a much larger monitor.
-  * If we use a 120 inch (diagonal) flat screen TV, with a width of 83 inches, then each candle will be about 0.9 millimeters wide.
+* Bottom line: You are ***not*** going to be able to see details on that many candles, unless you use a much larger monitor.
+  * If we use a **120 inch** (diagonal) flat screen TV, with a width of 83 inches, then each candle will be about 0.9 millimeters wide.
 
 ### The limitations of computer monitors (and printers).
 * All of the above assumes your monitor has more than enough resolution to draw the candles.  We will discuss monitors here, but the same principles apply to printers (except printer resolution is measured in **dpi** whereas monitors speak of **pixels**).
