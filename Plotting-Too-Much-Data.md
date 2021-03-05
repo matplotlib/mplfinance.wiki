@@ -58,8 +58,9 @@ for both vision and monitor/printer resolution, did not consider the space neede
   * interactive zoom
   * resample data
 
-* The Images Below show 2000 rows of ohlc data, **first as `type='candle'` and then as `type='line'`**.
-  * When taking such a "big picture view" of your data, perhaps a line chart is adquate:
+* If you really need to see the "big picture", for example a week or more of of intraday data, or more than 5 or 6 years of daily data, then consider making a **line** plot.  You are not going to be able to see detailed candlestick patterns anyway, and a line plot gives a smoother, cleaner view of the price movement and trends.
+
+  * The Images Below show 2000 rows of ohlc data, **first as `type='candle'` and then as `type='line'`**.
 
 ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png)
 ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png)
@@ -67,6 +68,15 @@ for both vision and monitor/printer resolution, did not consider the space neede
 
 ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)
 ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)
+
+
+
+
+
+
+
+
+
 
 * Ask yourself, if you want to take a "big picture view" of your data (in this case over 7 years worth), ask yourself if seeing the individual **one day at a time** candle patterns will really make a difference to you.  The question applies to viewing say 1 week of 1 minute candles (also approximately 2000 data points).  Perhaps if looking at 7 years of trading, then weekly (instead of daily) candles are more appropriate.  Or for 5 days of intraday trading, perhaps 5 minute (instead of 1 minute) intervals are just as useful for that long of a stretch of time.
 
