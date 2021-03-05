@@ -6,3 +6,4 @@
 
 ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/500CandlesLowResolution.pngimages/)
 
+![Testing 1 2 3](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/500CandlesLowResolution.png)
