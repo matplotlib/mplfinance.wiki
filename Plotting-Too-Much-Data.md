@@ -34,8 +34,8 @@
 ### The limitations of human eyesight
 * Consider plotting intraday candles at 1 minute intervals, for one full week of trading (5 trading days) at 6.5 hours each day: that's 1950 candles.  
 * A typical 27 inch (diagonal) computer monitor is 23.5 inches wide.  1950 candles full screen, and let's assume a space of 1/5 of a candle between each candle (so they aren't touching each other).  Each candle will be less than 0.26 millimeters.
-* The smallest object the human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.
-* You will see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself).  The 1/5 candle-width space between each candle is actuall too small to see; the candles will appear touching, making it difficult to distingish one candle from the next.  The space would have to be more like 2/5 the width of a candle, leaving less of the 23.5 inches for candles, so each candle would then be only about 0.22 millimeters wide.
+* The smallest object the average human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.
+* You **will** see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself).  The 1/5 candle-width space between each candle is actuall too small to see; the candles will appear touching, making it difficult to distingish one candle from the next.  The space would have to be more like 2/5 the width of a candle, leaving less of the 23.5 inches for candles, so each candle would then be only about 0.22 millimeters wide.
 * Bottom line: you are not going to be able to see details on that many candles, unless you use a much larger monitor, say 120 inch (diagonal) flat screen TV, the width of which is about 83 inches, making each candle about 0.9 millimeters.
 
 ### The limitations of computer monitors (and printers).
