@@ -47,7 +47,7 @@
 * **4K UHD** (Ultra High Definition) is **3840 x 2160 pixels**, giving 1.64 pixels per candle (if 1/5 candle space between each).  Still *not enough* to draw 1950 candles.
 * **8K UHD** at **7680 x 4320 pixels** gives 3.28 pixels per candle.  Each candle will be 3 pixels wide, and the wick 1 pixel wide, no matter how big the screen.
 
-### The above analysis 
+### The above analysis, 
 for both vision and monitor/printer resolution, did not consider the space needed for the plot's axes frame, for the y-axis ticks, and for the price labels.  Thus the above is a *generous* estimate; the actual candle sizes would there be even smaller.
 
 ---
