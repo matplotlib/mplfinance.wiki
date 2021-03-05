@@ -19,11 +19,15 @@
 
 ---
 ## Is there something wrong with Mplfinance?
-- No.  The limitations on being able to see candle detail for many candles at once, are due primarily to two things:
-  - the limitations of human eyesight.
-  - the current state of computer graphics technology
+No.  The limitations on being able to see candle detail for many candles at once, are due primarily to two things:
+- the limitations of human eyesight.
+- the current state of computer graphics technology
 
-Consider plotting 1800 candles.  Think of it this way:  Let's say your monitor is 24 inches wide (and let's assume your monitor has more than enough pixels, say 20,000 pixels across, to clearly draw the candles).  That means each candle is going to be less than 0.0127 inches wide.  That's about 1/3 of millmeter.  While possible to see, if you look very closely, it will still be difficult for your eye to see each candle as anything more than a small line (being as your eye would need to distinguish 3 candles in the space of 1 millimeter!)
+Consider plotting intraday candles at 1 minute intervals.  Let's say I want to look at one full week of trading, that's 5 trading days, 6.5 hours each day, so that's 1950 candles.  A typical 27 inch (diagonal) computer monitor is 23.5 inches wide.  If we plot 1950 candles full screen, and let's assume we need the width of about 1/5 of a candle between each candle (so they aren't touching each other), that means each candle will be less than 0.26 millimeters.  The smallest object the human eye can see is about 0.1 millimeter at a distance of 18 inches from the object.  So you will see a 0.26mm candle, but you would be hard pressed to make out any details (such as distinguishing the wick from the candle itself).  By the way, the 1/5 candle-width space between each candle is to small to see, so the candles will appear touching, making it difficult to distingish one candle from the next.  The space would have to be more like 2/5 the width of a candle, leaving less of the 23.5 inches for candles, so each candle would then be only about 0.22 millimeters wide.  Bottom line: you are not going to be able to see details on that many candles, unless maybe you if use a 120 inch flat screen TV for a monitor, the width of which is about 83 inches, making each candle about 0.9 millimeters.  Of course all of the above assumes your monitor has more than enough resolution to draw the candles.
+
+
+
+While possible to see, if you look very closely, it will still be difficult for your eye to see each candle as anything more than a small line (being as your eye would need to distinguish 3 candles in the space of 1 millimeter!)
 
 Now consider your monitor.  **What is the resolution of your monitor?**  Mine is basic HD, or 1920x1080.  On my monitor, 1883 candles means each candle is going to be about 1 pixel wide (with *no* space between candles).  Thus it impossible for the monitor to draw a candle.
 
