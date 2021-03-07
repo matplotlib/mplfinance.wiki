@@ -60,26 +60,27 @@ for both vision and monitor/printer resolution, did not consider the space neede
 
   **Below we explore each of these four approaches:**
 
-| `type='line'` |
-| ----- |
-| If you really need to see the "big picture", for example a week or more of of intraday data, or more than 5 or 6 years of daily data, then consider making a **line** plot.  You are not going to be able to see detailed candlestick patterns anyway, and a line plot gives a smoother, cleaner view of the price movement and trends. |
-| The Images Below show 2000 rows of ohlc data, **first as `type='candle'` and then as `type='line'`**. |
-| ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png) |
-| ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png) |
-| ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png) |
-| ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)|
+|&nbsp;&nbsp;&nbsp;| `type='line'` |&nbsp;&nbsp;&nbsp;|
+| ----- | ----- | ----- |
+|&nbsp;&nbsp;&nbsp;| If you really need to see the "big picture", for example a week or more of of intraday data, or more than 5 or 6 years of daily data, then consider making a **line** plot.  You are not going to be able to see detailed candlestick patterns anyway, and a line plot gives a smoother, cleaner view of the price movement and trends. |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp; | The Images Below show 2000 rows of ohlc data, **first as `type='candle'` and then as `type='line'`**. |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp; | ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png) |&nbsp;&nbsp;&nbsp; |
+|&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000CandlesHighRes.png) |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/DanielGoldfarb/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://raw.githubusercontent.com/matplotlib/mplfinance/toomuchdata/examples/images/2000ClosesLineHighRes.png)|&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;|
 
 <br>
 <br>
 
-| Interactive Zoom |
-| ------- |
-| Many matplotlib backends include an interactive zoom feature.  In the image below, this feature is indicated by the magnifying glass icon.  Clicking this icon allows the user to draw a rectangle on the plot, to indicate which area of the image they want to zoom in on.  Interactive Zoom gives you the ability to see the "big picture" ***and*** zoom in on various parts of the plot to example candle pattern details. |
-| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/interactive_zoom01.jpg)|
-| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/interactive_zoom01.jpg)|
-| This second image shows the result of the zooming in on a portion of the above plot.  Now we can see clearly that the above plot really **is** made of candlesticks.  The UI shows, in the upper right corner, the words "zoom rect" (for zoom rectangle) to indicate that zoom is currently in effect.  The user can zoom in on another portion of the plot by first clicking either the Home button, or the Back button (upper left of the UI) to return to the non-zoom state, and then click the magnifying glass again and draw a different rectangle to zoom in on a different portion of the plot.  It is also possible to zoom multiple times, gradually focusing in on a portion of the plot that may be interesting or important to you. |
-| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/interactive_zoom02.jpg) |
-| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/interactive_zoom02.jpg) |
+|&nbsp;&nbsp;&nbsp;| Interactive Zoom |&nbsp;&nbsp;&nbsp;|
+| ------- | ------- | ------- |
+|&nbsp;&nbsp;&nbsp;| Many matplotlib backends include an interactive zoom feature.  In the image below, this feature is indicated by the magnifying glass icon.  Clicking this icon allows the user to draw a rectangle on the plot, to indicate which area of the image they want to zoom in on.  Interactive Zoom gives you the ability to see the "big picture" ***and*** zoom in on various parts of the plot to example candle pattern details. |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/interactive_zoom01.jpg)|&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/interactive_zoom01.jpg)|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| This second image shows the result of the zooming in on a portion of the above plot.  Now we can see clearly that the above plot really **is** made of candlesticks.  The UI shows, in the upper right corner, the words "zoom rect" (for zoom rectangle) to indicate that zoom is currently in effect.  The user can zoom in on another portion of the plot by first clicking either the Home button, or the Back button (upper left of the UI) to return to the non-zoom state, and then click the magnifying glass again and draw a different rectangle to zoom in on a different portion of the plot.  It is also possible to zoom multiple times, gradually focusing in on a portion of the plot that may be interesting or important to you.|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/interactive_zoom02.jpg) |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/interactive_zoom02.jpg) |&nbsp;&nbsp;&nbsp;|
 
 
 
