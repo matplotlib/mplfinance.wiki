@@ -94,6 +94,8 @@ for both vision and monitor/printer resolution, did not consider the space neede
 <br>
 <br>
 
+---
+
 ### Resampling Data
 
 * At this point you can benefit by asking yourself:  If I want to take a "big picture view" of my data (for example, 5 to 7 years worth of daily data, or 5 to 7 days worth of minute-by-minute data) do I really need my data intervals to be so small (days, or minutes)?
@@ -103,9 +105,10 @@ for both vision and monitor/printer resolution, did not consider the space neede
   * converting minute-by-minute data into data every 5 minutes, or 15 minutes, or every hour.
   * or converting daily data into weekly data or monthly data.
 
-### For more information on resampling your data, see the following links:
-#### https://github.com/matplotlib/mplfinance/issues/307#issuecomment-752702973
-#### https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas
+  ### For more information on resampling your data, see the following links:
+  ### &bull; [Discussion and Comparison of Various Resamplings](https://github.com/matplotlib/mplfinance/issues/307#issuecomment-752702973).
+  ### &bull; [Resampling Time Series Data with Pandas](https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas)
+
 
 
 
