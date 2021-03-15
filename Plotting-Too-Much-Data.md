@@ -85,10 +85,15 @@ for both vision and monitor/printer resolution, did not consider the space neede
 
 |&nbsp;&nbsp;&nbsp;| Plot Less Data |&nbsp;&nbsp;&nbsp;|
 | ------- | ------- | ------- |
-|&nbsp;&nbsp;&nbsp;| If Interactive Zoom is not available, one can acheive the same result by plotting less data.  **This is easily done by slicing the data.** <br>The plot below, which is almost identical to the plot above, was made by slicing the DataFrame with the following code: ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/less_data_code.jpg) |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| If Interactive Zoom is not available, one can acheive the same result by plotting less data.<br> **This is easily done by slicing the data.** <br>The plot below, which is almost identical to the plot above, was made with the following code:|&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/less_data_code.jpg) |&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/less_data_code.jpg) |&nbsp;&nbsp;&nbsp;|
 |&nbsp;&nbsp;&nbsp;| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/less_data.jpg)|&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;|
 |&nbsp;&nbsp;&nbsp;| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/less_data.jpg)|&nbsp;&nbsp;&nbsp;|
 
+|&nbsp;&nbsp;&nbsp;| **Resample Data** |&nbsp;&nbsp;&nbsp;|
+| ------- | ------- | ------- |
+|&nbsp;&nbsp;&nbsp;| ... | &nbsp;&nbsp;&nbsp;|
 
 
 
