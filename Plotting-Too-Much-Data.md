@@ -91,21 +91,26 @@ for both vision and monitor/printer resolution, did not consider the space neede
 |&nbsp;&nbsp;&nbsp;| ![](https://github.com/matplotlib/mplfinance/blob/toomuchdata/examples/images/less_data.jpg)|&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;|
 |&nbsp;&nbsp;&nbsp;| ![](https://github.com/DanielGoldfarb/mplfinance/blob/toomuchdata/examples/images/less_data.jpg)|&nbsp;&nbsp;&nbsp;|
 
-|&nbsp;&nbsp;&nbsp;| **Resample Data** |&nbsp;&nbsp;&nbsp;|
-| ------- | ------- | ------- |
-|&nbsp;&nbsp;&nbsp;| ... | &nbsp;&nbsp;&nbsp;|
-
-
-
 <br>
 <br>
 
+### Resampling Data
+
+* At this point you can benefit by asking yourself:  If I want to take a "big picture view" of my data (for example, 5 to 7 years worth of daily data, or 5 to 7 days worth of minute-by-minute data) do I really need my data intervals to be so small (days, or minutes)?
+  * If looking at 7 years of data, perhaps ***weekly*** candles are sufficient, or even better than *daily* candles.
+  * If looking at a week of intraday data, perhaps 5 minute canldes, or 10 minute candles, are sufficient or even better than *one* minute candles.
+* Pandas makes it easy to **resample** your data, for example:
+  * converting minute-by-minute data into data every 5 minutes, or 15 minutes, or every hour.
+  * or converting daily data into weekly data or monthly data.
+
+### For more information on resampling your data, see the following links:
+#### https://github.com/matplotlib/mplfinance/issues/307#issuecomment-752702973
+#### https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas
 
 
 
-* Ask yourself, if you want to take a "big picture view" of your data (in this case over 7 years worth), ask yourself if seeing the individual **one day at a time** candle patterns will really make a difference to you.  The question applies to viewing say 1 week of 1 minute candles (also approximately 2000 data points).  Perhaps if looking at 7 years of trading, then weekly (instead of daily) candles are more appropriate.  Or for 5 days of intraday trading, perhaps 5 minute (instead of 1 minute) intervals are just as useful for that long of a stretch of time.
 
-If not, then perhaps use a line chart.  If yes, then consider resampling your data, so that each candle represents, not one day, but one week, or one month, etc.
+
 
 
 
