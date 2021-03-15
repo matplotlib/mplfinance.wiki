@@ -7,6 +7,8 @@
 
 * [**Resampling-Time-Series-Data-with-Pandas**](https://github.com/matplotlib/mplfinance/wiki/Resampling-Time-Series-Data-with-Pandas)
 
+* [**Handling Too Much Data**](https://github.com/matplotlib/mplfinance/wiki/Plotting-Too-Much-Data)
+
 * [**Matplotlib Legend References**](https://github.com/matplotlib/mplfinance/wiki/Legend-Reference)
 
 * [Archive (mostly invalid)](https://github.com/matplotlib/mplfinance/wiki/Archive)
