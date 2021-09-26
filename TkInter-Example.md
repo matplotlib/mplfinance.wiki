@@ -36,7 +36,7 @@
         addedPlots = [mpfStoch, mpfBB]
     
         # Generate the plots and and return the figure
-        fig = mpf.plot(df, type='candlestick', volume=True, returnfig=True, addplot=addedPlots, figscale=2.0)
+        fig, _ = mpf.plot(df, type='candlestick', volume=True, returnfig=True, addplot=addedPlots, figscale=2.0)
     
         # Make a top level window
         top = tk.Toplevel()
