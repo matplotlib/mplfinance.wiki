@@ -7,6 +7,7 @@ Listing them here for now.  Hopefully eventually all will include warnings in th
 | `figscale` | mplfinance has ***no*** access to the Figure (when in external axes mode) |
 | `figratio` | mplfinance has ***no*** access to the Figure (when in external axes mode) |
 | `figsize` | mplfinance has ***no*** access to the Figure (when in external axes mode) |
+| `title` | mplfinance has ***no*** access to the Figure (when in external axes mode).  Use `axtitle` instead (or *don't* use external Axes mode). |
 | `volume=True` | user must specify `volume=<AxesObject>` (since all Axes are external, mplfinance otherwise doesn't know which Axes to use for volume). |
 | x-axis ticks only on the bottom plot | since Axes are external, mplfinance has no idea which one is on the bottom. |
 | `secondary_y` | a secondary y ***is*** actually another Axes; so user must provide the secondary_y Axes object via `ax=<AxesObject>` |
