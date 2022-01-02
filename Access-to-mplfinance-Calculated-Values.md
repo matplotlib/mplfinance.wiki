@@ -1,6 +1,6 @@
 Sometimes you may want to see or use values that mplfinance calculated internally.  This is particularly helpful to gain access to Renko and/or Point-and-Figure data.  But other values (such as moving averages, minimums and maximums) are also returned.
 
-To gain access to calculated values, you must set a variable equal to **an empty dictionary**.  Then pass this variable as the value of **kwarg `return_calculated_values`.   Mplfinance will fill the empty dictionary with various calculated values.  
+To gain access to calculated values, you must set a variable equal to **an empty dictionary**.  Then pass this variable as the value of **kwarg `return_calculated_values`**.   Mplfinance will fill the empty dictionary with various calculated values.  
 
 Note well: If you do this more than once with the same variable *you must reset the variable to be an **empty dict** every time.*
 
