@@ -98,9 +98,23 @@ The underlying **matplotlib Artists** (graphics) code (as far as I know) does no
 
 ### What this means for mplfinance users:
 
-Most mplfinance users can be blissfully ignorant of these internal workings.  The user provides `Pandas Timestamps` (in the form of a `DatetimeIndex` within a `Pandas DataFrame`) and mplfinance handles the rest.  In some cases (for example with [`vlines` and `alines` kwargs](https://github.com/matplotlib/mplfinance/blob/master/examples/using_lines.ipynb)) the user can provide not only `Pandas Timestamps`, but also `python datetimes`, or even `strings` representing a Date or Timestamp (for example "03-30-2022 13:00").  Again mplfinance handles this, converting the strings or datetimes, and even handling the case where the placement of `vlines` or `alines` requires time-axis interpolation between trading points in the OHLC data.  (The interested user can see the [code  here](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246).)
+Most mplfinance users can be blissfully ignorant of these internal workings.  The user provides `Pandas Timestamps` (in the form of a `DatetimeIndex` within a `Pandas DataFrame`) and mplfinance handles the rest.  
 
-The edge cases where this *does* affect mplfinance users are are those that involve [directly accessing the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects), in order to plot data or objects *that require use of the x-axis.*
+In some cases (for example with [`vlines` and `alines` kwargs](https://github.com/matplotlib/mplfinance/blob/master/examples/using_lines.ipynb)) the user may provide not only `Pandas Timestamps`, but also `python datetimes`, or even `strings` representing a Date or Timestamp (for example "03-30-2022 13:00").  Again mplfinance handles this, converting the strings or datetimes, and even handling the case where the placement of `vlines` or `alines` requires time-axis interpolation between trading points in the OHLC data.  (The interested user can see the [code  here](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246).)
+
+*The cases where this **does** affect mplfinance users* are those that involve ***[directly accessing the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.***
+
+In such a case, the first rule is to be aware of the `show_nontrading` setting.  If this kwarg is *not* specified, then it defaults to `False`.
+- If `show_nontrading` is `False`, then the x-axis variable is a floating point representing the row number of the data in the dataframe.
+- If `show_nontrading` is `True`, then the x-axis variable is the **matplotlib date**.
+
+When specifying x-axis data to an Axes object directly (i.e. *not* through mplfinance), the user must convert and pass the appropriate data (row number as a float, or matplotlib date).
+
+
+
+
+
+
 
 
 
