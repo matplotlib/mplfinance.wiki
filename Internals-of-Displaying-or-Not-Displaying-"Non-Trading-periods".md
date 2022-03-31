@@ -8,13 +8,13 @@ Unfortunately, for a small number of cases this goal is not yet achieved.  We ar
 
 ---
 
-To begin with, `Matplotlib datetimes` are different from `Pandas Timestamps` and from `python datetimes` (which in turn are also different from each other).  Although it is relatively simple to convert from one to the other, in keeping with the mission of mplfinance, to make it easy for the user to plot financial market data, mplfinance does this conversion for you.  Users should not have to worry or think about `matplotlib datetimes`.
+To begin with, `Matplotlib datetimes` are different from `Pandas Timestamps` and from `python datetimes` (which in turn are also different from each other).  Although it is relatively simple to convert from one to the other, in keeping with the mission of mplfinance, to make it easy for the user to plot financial market data, mplfinance does this conversion for you.  *Users should not have to worry or think about* `matplotlib datetimes`.
 
 - **This has implications for people who choose [to work directly with the Matplotlib Figure and Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) when working with mplfinance.**
 
 In such cases users must be aware that the x-axis data ***may be matplotlib datetimes*** and that they may have to convert their own data.
 
-- Notice that we said ***may be*** matploblib datetimes: There is yet another wrinkle the requires mplfinance to internally deal with yet another representation or mapping of datetimes.
+- Notice that we said ***may be*** matplotlib datetimes: There is another wrinkle the requires mplfinance to internally deal with yet another representation or mapping of datetimes.
 
 ---
 
@@ -55,10 +55,10 @@ For example, some daily data might look like this:
 
 ---
 
-### When we tell Matplotlib that the x-axis is time, Matplotlib assumes the **time axis** as ***continuous***.
+### When we tell Matplotlib that the x-axis is time, Matplotlib assumes the **time axis** as ***continuous*** (a reasonable assumption).
 
 ### This means that the time axis will display ***ALL*** times between the first time and the last time in the data set.
-#### The result is gaps in the plot where trading did not occur:
+### The result is gaps in the plot *where there is NO trading data*:
 
 ![nontrading_gaps](https://user-images.githubusercontent.com/11164790/160944837-6275c51d-de81-41f9-87e2-685182505f94.png)
 
@@ -68,8 +68,9 @@ For example, some daily data might look like this:
 
 ---
 
-#### However, most people looking at financial markets data ***prefer not to see these gaps.***
-**For this reason, in mplfinance, the default value for `show_nontrading` is `False`:**
+## However, most people working with financial markets data ***prefer not to see these gaps.***
+
+### **For this reason, in mplfinance, the default value for `show_nontrading` is `False`:**
 
 ![no_nontrading_gaps](https://user-images.githubusercontent.com/11164790/160945605-bfc7331a-4bdb-4b32-9650-d6548d9836a3.png)
 
@@ -79,7 +80,7 @@ For example, some daily data might look like this:
 
 ## The problem with *NOT* displaying Non-Trading periods is that, mathematically, THE TIME AXIS IS NOW DISCONTINUOUS with respect to time.
 
-## So, while we don't see gaps in the plotted data, ***there are "gaps", or really DISCONTINUITIES, in the x-axis itself.***
+## So, while we don't see gaps in the plotted data, ***there are DISCONTINUITIES, in the x-axis itself.***
 
 ---
 
