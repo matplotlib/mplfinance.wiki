@@ -88,18 +88,21 @@ For example, some daily data might look like this:
 
 As mentioned above, when we squeeze out the non-trading gaps from market data (for example we put Monday right after Friday, or we put 09:30 Tuesday right after 16:00 Monday) we create discontinuities in the time-axis.  
 
-This means that a particular small length of x-axis may correpsond to 1 day of time at one place on the axis, but the same length of axis may correspond to 2 days or 3 days or even 4 days at another place on the same axis.  (This has implications for drawing trend lines, and interpolating and extrapolating, as we will discuss below).
+This means that a particular small length of x-axis may correpsond to 1 day of time at one place on the axis, but the same length of axis may correspond to 2 days or 3 days or even 4 days at another place on the same axis.  (This has implications for drawing trend lines, and for interpolating between data points, as we will discuss below).
 
-The underlying matplotlib Artists (graphics) code (as far as I know) does not support a discontinuous axis.  It treats every axis within an Axes object as continuous from its minimum to its maximum.  Therefore in order to plot a discontinuous time series, with no gaps (for example so Monday is right after Friday, and 09:30 Tuesday is rogjt after 16:00 Monday) *we need to provide the Axes object with a set of continuous data to use for the x-axis.* 
- This is simple to do as long as that data somehow maps to the discontinuous time series.  
+The underlying **matplotlib Artists** (graphics) code (as far as I know) does not support a discontinuous axis.  It treats every axis within an Axes object as continuous, from its minimum to its maximum.  Therefore, in order to plot a discontinuous time series with no gaps, *we need to provide the Axes object with a set of continuous data to use for the x-axis.*  This is simple to do as long as that continuous data somehow maps to the discontinuous time series.  
 
-*Mplfinance does this by using the **row** number of the DataFrame as the x-axis variable*.  For example, if the DataFrame contains 90 rows of data, then the x-axis variable will be a floating point number ranging from 0.0 to 89.  Mplfinance then **formats the x-axis datetimes** displayed along the axis by internally maintaining a mapping between the row number and the actual datetime.
+*Mplfinance does this by using the **row number** of the DataFrame as the x-axis variable*.  For example, if the DataFrame contains 90 rows of data, then the x-axis variable will be a floating point number ranging from 0.0 to 89.  Mplfinance then **formats the displayed x-axis datetimes** by internally maintaining a mapping between the row number and the actual datetime.
+
+---
+
+### What this means for mplfinance users:
+
+Most mplfinance users can be blissfully ignorant of these internal workings.  The user provides `Pandas Timestamps` (in the form of a `DatetimeIndex` within a `Pandas DataFrame`) and mplfinance handles the rest.  In some cases (for example with [`vlines` and `alines` kwargs](https://github.com/matplotlib/mplfinance/blob/master/examples/using_lines.ipynb)) the user can provide not only `Pandas Timestamps`, but also `python datetimes`, or even `strings` representing a Date or Timestamp (for example "03-30-2022 13:00").  Again mplfinance handles this, converting the strings or datetimes, and even handling the case where the placement of `vlines` or `alines` requires time-axis interpolation between trading points in the OHLC data.  (The interested user can see the [code  here](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246).)
+
+The edge cases where this *does* affect mplfinance users are are those that involve [directly accessing the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects), in order to plot data or objects *that require use of the x-axis.*
 
 
 
 
-The complexity here comes into play (as you mentioned) when you want to avoid gaps in the plot due to non-trading periods. There is no simple way to skip over datetimes that have no data associated with them. Essentially the x-axis then becomes non-linear, and discontinuous, with respect to time. One way to implement such a non-linear, discontinuous time axis, is to plot the data according to the row number in the dataframe (row number being linear and, at least in integer space, continuous). Then maintain a mapping between actual datetimes and row numbers or fractions thereof (for plotting purposes). This is how it is implemented inside mplfinance. For the most part, this is transparent to the user. For example, when using kwarg alines, users can specify dates or datetimes (even though the x-axis is row number) and mplfinance automatically finds the appropriate row number (or fraction thereof) where the aline vertex should be placed.
 
-I say "for the most part" because when a user wants to do something with the Axes objects (from returnfig=True or when in external axes mode) then (as long as show_nontrading is False) then the user themselves must generate and use the datetime:row mapping.
-
-I am currently working on an enhancement that will make this easier, exposing mapping transform functions which will allow users to work entirely in datetime space, which is clearly more intuitive in most situations.
