@@ -149,6 +149,8 @@ def _date_to_iloc(dtseries,date):
     return (loc1+loc2)/2.0
 ```
 
+---
+
 #### Example Converting to matplotlib datetimes:
 - Pandas `DatetimeIndex` objects store their datetimes as Pandas `Timestamp` objects.  `Timestamps` are similar to ***but different from*** Python `datetime` objects.
 - Matplotlib dates (datetimes) are simply **floating point numbers** where the whole number portion is the number of days since January 1st of the year zero on the Gregorian calendar, and the fractional portion is the fraction of a day since the start of the day (midnight).
