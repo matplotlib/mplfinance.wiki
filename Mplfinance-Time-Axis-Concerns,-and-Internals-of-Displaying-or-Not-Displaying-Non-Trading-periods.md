@@ -119,7 +119,9 @@ When specifying x-axis data to an Axes object directly (i.e. *not* through mplfi
 #### Example Converting to floating point row numbers:
 - If a range of dates or datetimes are stored in a `Pandas DatetimeIndex`, then any Timestamp or datetime within that range can be easily converted to the floating point row number (interpolating for fractions of a row).  We can do this using Pandas's ability to find (one or more rows) by the keys in an Pandas Index.  
 - The simplest way to do this is to first convert the DatetimeIndex into a Pandas Series of datetimes (Timestamps) indexed by those same datetimes (Timestamps).  If **`dtindex`** is the DatetimeIndex, then we simply do: **` dtseries = dtindex.to_series()`**.  
-- After this, [the code looks something like this](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246).  Note that (for simplicity) this code does not truly interpolate, but rather takes the midpoint when the datetime falls between two rows.  [(See function `_date_to_iloc_linear()` also in file src/mplfinance/_utils.py](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L246-L273) for an example of code that linearly interpolates between two rows).
+- After this, [the code looks something this](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246):
+  - Note that (for simplicity) this code does not truly interpolate, but rather takes the midpoint if the datetime falls between two rows.  
+  - For an example of code that linearly interpolates between rows see [function `_date_to_iloc_linear()`](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L246-L273) (in file src/mplfinance/_utils.py).
 
 ```python
 def _date_to_iloc(dtseries,date):
