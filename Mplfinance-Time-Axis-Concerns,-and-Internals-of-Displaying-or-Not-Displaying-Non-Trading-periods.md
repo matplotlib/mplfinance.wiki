@@ -108,9 +108,68 @@ In some cases (for example with [`vlines` and `alines` kwargs](https://github.co
 
 *The cases where this **does** affect mplfinance users* are those that involve ***[directly accessing the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.***
 
-In such a case, the first rule is to be aware of the `show_nontrading` setting.  If this kwarg is *not* specified, then it defaults to `False`.
+In such a case, the first rule is to be aware of the `show_nontrading` setting.  If this kwarg is *not* specified, then it defaults to `False`.  Then the following table applies:
 - If `show_nontrading` is `False`, then the x-axis variable is a floating point representing the row number of the data in the dataframe.
 - If `show_nontrading` is `True`, then the x-axis variable is the **matplotlib date**.
 
 When specifying x-axis data to an Axes object directly (i.e. *not* through mplfinance), the user must convert and pass the appropriate data (row number as a float, or matplotlib date).
+
+---
+
+#### Example Converting to floating point row numbers:
+- If a range of dates or datetimes are stored in a `Pandas DatetimeIndex`, then any Timestamp or datetime within that range can be easily converted to the floating point row number (interpolating for fractions of a row).  We can do this using Pandas's ability to find (one or more rows) by the keys in an Pandas Index.  
+- The simplest way to do this is to first convert the DatetimeIndex into a Pandas Series of datetimes (Timestamps) indexed by those same datetimes (Timestamps).  If **`dtindex`** is the DatetimeIndex, then we simply do: **` dtseries = dtindex.to_series()`**.  
+- After this, [the code looks something like this](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L222-L246):
+
+```python
+def _date_to_iloc(dtseries,date):
+    '''Convert a `date` to a location, given a date series w/a datetime index. 
+       If `date` does not exactly match a date in the series then interpolate between two dates.
+       If `date` is outside the range of dates in the series, then raise an exception
+      .
+    '''
+    d1s = dtseries.loc[date:]
+    if len(d1s) < 1:
+        sdtrange = str(dtseries[0])+' to '+str(dtseries[-1])
+        raise ValueError('User specified line date "'+str(date)+'" is beyond (greater than) range of plotted data ('+sdtrange+').')
+    d1 = d1s.index[0]
+    d2s = dtseries.loc[:date]
+    if len(d2s) < 1:
+        sdtrange = str(dtseries[0])+' to '+str(dtseries[-1])
+        raise ValueError('User specified line date "'+str(date)+'" is before (less than) range of plotted data ('+sdtrange+').')
+    d2 = dtseries.loc[:date].index[-1]
+    # If there are duplicate dates in the series, for example in a renko plot
+    # then .get_loc(date) will return a slice containing all the dups, so:
+    loc1 = dtseries.index.get_loc(d1)
+    if isinstance(loc1,slice): loc1 = loc1.start
+    loc2 = dtseries.index.get_loc(d2)
+    if isinstance(loc2,slice): loc2 = loc2.stop - 1
+    return (loc1+loc2)/2.0
+```
+
+#### Example Converting to matplotlib datetimes:
+- Pandas `DatetimeIndex` objects store their datetimes as Pandas `Timestamp` objects.  `Timestamps` are similar to ***but different from*** Python `datetime` objects.
+- Matplotlib dates (datetimes) are simply **floating point numbers** where the whole number portion is the number of days since January 1st of the year zero on the Gregorian calendar, and the fractional portion is the fraction of a day since the start of the day (midnight).
+- Afik, it is *not* possible to convert directly from `Timestamps` to Matplotlib dates, rather `Timestamps` must first be converted to Python `datetimes` which are then converted to matplotlib dates (datetimes).
+- The code looks [something like this](https://github.com/matplotlib/mplfinance/blob/master/src/mplfinance/_utils.py#L337-L348):
+```python
+import pandas as pd
+import matplotlib.dates as mdates
+import datetime
+def _date_to_mdate(date):
+    # Whether a string or Timestamp, first convert to a Python datetime
+    if isinstance(date,str):
+        # use pandas to convert the string to a pydatetime
+        # (this could be done with module dateutil, but we're already using pandas)
+        pydt = pd.to_datetime(date).to_pydatetime()
+    elif isinstance(date,pd.Timestamp):
+        pydt = date.to_pydatetime()
+    elif isinstance(date,(datetime.datetime,datetime.date)):
+        pydt = date
+    else:
+        return None
+    # convert Python datetime to matplotlib datetime:
+    return mdates.date2num(pydt)
+```
+
 
