@@ -92,7 +92,7 @@ For example, some daily data might look like this:
 
 As mentioned above, when we squeeze out the non-trading gaps from market data (for example we put Monday right after Friday, or we put 09:30 Tuesday right after 16:00 Monday) we create discontinuities in the time-axis.  
 
-This means that a particular small length of x-axis may correpsond to 1 day of time at one place on the axis, but the same length of axis may correspond to 2 days or 3 days or even 4 days at another place on the same axis.  (This has implications for drawing trend lines, and for interpolating between data points, as we will discuss below).
+This means that a particular small length of x-axis may correpsond to 1 day at one place on the axis, but the same length of axis may correspond to 2 days or 3 days or even 4 days at another place on the same axis.  (This has implications for drawing trend lines, and for interpolating between data points, as we will discuss below).
 
 The underlying **matplotlib Artists** (graphics) code (as far as I know) does not support a discontinuous axis.  It treats every axis within an Axes object as continuous, from its minimum to its maximum.  Therefore, in order to plot a discontinuous time series with no gaps, *we need to provide the Axes object with a set of continuous data to use for the x-axis.*  This is simple to do as long as that continuous data somehow maps to the discontinuous time series.  
 
