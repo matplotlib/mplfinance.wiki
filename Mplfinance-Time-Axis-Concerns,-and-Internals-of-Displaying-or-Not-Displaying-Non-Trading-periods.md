@@ -1,18 +1,18 @@
 ## Who should read this article:
 
-In this article we describe handling of the time axis (the x-axis) when plotting Time-Series data in general, and Financial Markets Data in particular.
+In this article we describe internal workings of the time axis (the x-axis) when plotting Time-Series data in general, and Financial Markets Data in particular.
 
-Most mplfinance users can be blissfully ignorant of these internal workings of the time-axis.  For them this information is irrelevant: the user simply provides `Pandas Timestamps`, or `python datetimes`, or `strings` representing a date or datetime, *and mplfinance handles the rest.*
+This information is not necessary for most mplfinance users.  The user simply provides `Pandas Timestamps`, or `python datetimes`, or `strings` representing a date or datetime, *and mplfinance handles the rest.*
 
 #### However, this article *is* important for mplfinance users who ***[directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.***
 
-As a reminder, direct access of mplfinance Axes objects is discouraged.  Doing so will always require more code (see below).  There are cases, however, where accessing Axes is necessary.  There is presently an enhancement underway to make it less necessary.  In the meantime, this article can provide a better understanding of time axis, in order to help those users who must [directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.
+As a reminder, direct access of mplfinance Axes objects is discouraged.  Doing so will always require more code (see below).  There are cases, however, where accessing Axes is necessary.  Presently, there an enhancement underway to make it much less necessary.  In the meantime, this article can provide a better understanding of time axis, in order to help those users who must [directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.
 
 ---
 
 ## Mplfinance and the Matplotlib Time Axis:
 
-The first thing to understand is that `Matplotlib datetimes` are not the same as `Pandas Timestamps` nor `python datetimes` (which in turn are also different from each other).  Although it is relatively simple to convert from one to the other, in keeping with the mission of mplfinance, to make it easy for the user to plot financial market data, mplfinance does this conversion for you.  *Users should not have to worry or think about* `matplotlib datetimes`.
+The first thing to understand is that `Matplotlib datetimes` are not the same as `Pandas Timestamps` nor `python datetimes` (which in turn are also different from each other).  Although it is relatively simple to convert from one to the other, mplfinance does this conversion for you.  *Users should not have to worry or think about* `matplotlib datetimes`.
 
 - **This has implications for people who choose [to work directly with the Matplotlib Figure and Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) when working with mplfinance.**
 
