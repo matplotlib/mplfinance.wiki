@@ -96,7 +96,7 @@ This means that a particular small length of x-axis may correpsond to 1 day at o
 
 The underlying **matplotlib Artists** (graphics) code (as far as I know) does not support a discontinuous axis.  It treats every axis within an Axes object as continuous, from its minimum to its maximum.  Therefore, in order to plot a discontinuous time series with no gaps, *we need to provide the Axes object with a set of continuous data to use for the x-axis.*  This is simple to do as long as that continuous data somehow maps to the discontinuous time series.  
 
-*Mplfinance does this by using the **row number** of the DataFrame as the x-axis variable*.  For example, if the DataFrame contains 90 rows of data, then the x-axis variable will be a floating point number ranging from 0.0 to 89.  Mplfinance then **formats the displayed x-axis datetimes** by internally maintaining a mapping between the row number and the actual datetime.
+*Mplfinance does this by using the **row number** of the DataFrame as the x-axis variable*.  For example, if the DataFrame contains 90 rows of data, then the x-axis variable will be a floating point number ranging from 0.0 to 89.  Mplfinance then **displays datetimes along the x-axis** by internally maintaining a mapping between the row number and the datetime.
 
 ---
 
