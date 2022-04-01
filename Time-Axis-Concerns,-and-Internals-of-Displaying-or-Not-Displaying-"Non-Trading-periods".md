@@ -6,7 +6,7 @@ Most mplfinance users can be blissfully ignorant of these internal workings of t
 
 #### However, this article *is* important for mplfinance users who ***[directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.***
 
-As a reminder, direct access of mplfinance Axes objects is discouraged.  Doing so will always require more code (see below).  There are cases, however, where accessing the Axes is necessary.  While there is an enhancement underway to make it less necessary, this article can provide a better understanding of time axis in order to help those who must [directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.
+As a reminder, direct access of mplfinance Axes objects is discouraged.  Doing so will always require more code (see below).  There are cases, however, where accessing Axes is necessary.  There is presently an enhancement underway to make it less necessary.  In the meantime, this article can provide a better understanding of time axis, in order to help those users who must [directly access the mplfinance Axes objects](https://github.com/matplotlib/mplfinance/wiki/Acessing-mplfinance-Figure-and-Axes-objects) in a way that requires use of the x-axis.
 
 ---
 
